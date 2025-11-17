@@ -3,6 +3,15 @@
 Projeto desenvolvido em **Java 21**, sem frameworks, para gerenciar o acervo e os empréstimos de uma biblioteca pública com recursos físicos e digitais.
 
 ---
+📚 Autoria
+
+Autores: Carlos Ramalho, Gustavo Portela, Rafael Mendes
+Linguagem: Java 21
+Instituição: Projeto desenvolvido conforme requisitos de POO – Biblioteca Cidadã
+Turma 6NA 
+Matéria Paradigmas da Programação
+Prof. Adilson da Silva
+
 
 ## 🧠 Objetivo do Sistema
 
@@ -60,46 +69,44 @@ br.recife.biblioteca
 Certifique-se de estar no diretório raiz do projeto (onde está a pasta `src`).
 
 ### 🔹 1. Compilar todo o projeto
-```bash
-javac -d out $(find src -name "*.java")
-
-## 🧪 Testes Manuais Implementados
-
-A classe TesteManual.java realiza verificações automáticas no terminal, sem uso de bibliotecas externas.
-Cada teste exibe o valor obtido e o esperado.
-
-Nº	Teste	O que valida	Pilares
-1️⃣	Prazo por tipo de usuário	Aluno, Servidor, Visitante têm prazos distintos	Herança / Polimorfismo
-2️⃣	Cálculo de multa	Livro aplica R$1,00/dia de atraso	Polimorfismo
-3️⃣	Composição Livro–Capitulo	Capítulos só existem dentro de um livro	Composição
-4️⃣	Empréstimo e devolução	Verifica disponibilidade e fluxo de devolução	Agregação / Encapsulamento
-5️⃣	Empréstimo duplicado	Lança exceção ao tentar emprestar item já emprestado	Encapsulamento / Regra de negócio
+RUN JAVA na classe BibliotecaApp que contem nossa main function.
 
 
 🧾 Exemplo de Saída Esperada
 
-===== TESTES MANUAIS - BIBLIOTECA CIDADÃ =====
+===== SIMULAÇÃO: BIBLIOTECA CIDADÃ =====
 
-→ Teste 1: Prazos padrão por tipo de usuário
-Aluno: 14 dias (esperado 14)
-Servidor: 28 dias (esperado 28)
-Visitante: 7 dias (esperado 7)
+Usuários cadastrados:
+ - Aluno - Carlos (111.222.333-44)
+ - Servidor - Adilson (555.666.777-88)
+ - Visitante - João (999.000.111-22)
 
-→ Teste 2: Multa para Livro com 5 dias de atraso = 5.0 (esperado 5.0)
+Recursos cadastrados:
+ - Java Moderno (2023) - Disponível | Autor: Autor Exemplo
+ - Revista TI Hoje (2024) - Disponível | Edição: 5
+ - Aprenda Java com Vídeos (2023) - Disponível | Arquivo: mp4 (500.0 MB)
 
-→ Teste 3: Livro com capítulos
-Capítulo 1: Introdução (20 páginas)
-Capítulo 2: Encapsulamento (30 páginas)
-Total de capítulos: 2 (esperado 2)
+Realizando empréstimo do livro para o aluno...
+Empréstimo criado: Empréstimo ? Usuário: Carlos | Recurso: Java Moderno | Em: 2025-11-12 | Prevista: 2025-11-26 | Devolução: ?
 
-→ Teste 4: Empréstimo realizado
-Recurso disponível após empréstimo? false (esperado false)
-Recurso disponível após devolução? true (esperado true)
+Tentando emprestar o mesmo livro novamente (deve falhar):      
+? Erro esperado: Recurso já emprestado!
 
-→ Teste 5: Empréstimo duplicado deve lançar exceção
-✅ Exceção capturada corretamente: Recurso já emprestado!
+Devolvendo o livro...
+Livro devolvido. Disponibilidade: true
 
-===== FIM DOS TESTES =====
+Realizando empréstimo de mídia digital para visitante...       
+Empréstimo criado: Empréstimo ? Usuário: João | Recurso: Aprenda Java com Vídeos | Em: 2025-11-12 | Prevista: 2025-11-19 | Devolução: ?
+
+Itens atualmente emprestados:
+ - Aprenda Java com Vídeos (2023) - Emprestado | Arquivo: mp4 (500.0 MB)
+
+Capítulos do livro 'Java Moderno':
+   * Capítulo 1: Introdução (15 páginas)
+   * Capítulo 2: POO em Java (20 páginas)
+   * Capítulo 3: Coleções e Streams (25 páginas)
+
+===== FIM DA SIMULAÇÃO =====
 
 🧰 Tecnologias Utilizadas
 
@@ -121,8 +128,3 @@ A interface CLI (BibliotecaCLI) evita dependência de frameworks gráficos e foc
 
 Os testes manuais substituem o JUnit, mantendo a portabilidade e compatibilidade com o requisito "apenas Java SE".
 
-📚 Autoria
-
-Autores: Carlos Ramalho, Gustavo Portela, Rafael Mendes
-Linguagem: Java 21
-Instituição: Projeto desenvolvido conforme requisitos de POO – Biblioteca Cidadã
