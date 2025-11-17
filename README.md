@@ -5,7 +5,9 @@ Projeto desenvolvido em **Java 21**, sem frameworks, para gerenciar o acervo e o
 ---
 📚 Autoria
 
-Autores: Carlos Ramalho, Gustavo Portela, Rafael Mendes
+Autores: Carlos Alberto Ramalho-01585045
+         Gustavo Portela-01604533
+         Rafael Mendes-01604007
 Linguagem: Java 21
 Instituição: Projeto desenvolvido conforme requisitos de POO – Biblioteca Cidadã
 Turma 6NA 
